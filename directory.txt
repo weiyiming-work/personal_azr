@@ -1,0 +1,1019 @@
+卷 Data 的文件夹 PATH 列表
+卷序列号为 EEDC-F4DE
+D:.
+│  .gitignore
+│  directory.txt
+│  LICENSE
+│  README.md
+│  requirements.txt
+│  
+├─absolute_zero_reasoner
+│  │  main_azr_ppo.py
+│  │  __init__.py
+│  │  
+│  ├─configs
+│  │      azr_ppo_trainer.yaml
+│  │      
+│  ├─data_construction
+│  │      constructor.py
+│  │      process_code_reasoning_data.py
+│  │      process_data.py
+│  │      prompts.py
+│  │      __init__.py
+│  │      
+│  ├─rewards
+│  │      code_reward.py
+│  │      custom_evaluate.py
+│  │      math_utils.py
+│  │      reward_managers.py
+│  │      __init__.py
+│  │      
+│  ├─trainer
+│  │  │  __init__.py
+│  │  │  
+│  │  └─ppo
+│  │          azr_ray_trainer.py
+│  │          reason_rl_ray_trainer.py
+│  │          __init__.py
+│  │          
+│  └─utils
+│      │  auxiliary.py
+│      │  convert2hf.py
+│      │  tracking.py
+│      │  __init__.py
+│      │  
+│      ├─code_utils
+│      │      checks.py
+│      │      parsers.py
+│      │      python_executor.py
+│      │      templates.py
+│      │      __init__.py
+│      │      
+│      ├─dataset
+│      │      rl_dataset.py
+│      │      __init__.py
+│      │      
+│      └─logging_utils
+│              stdout.py
+│              __init__.py
+│              
+├─assets
+│      absolute_zero_paradigm.png
+│      azr.png
+│      
+├─data
+│      14b_coder_code_f_seed_io.jsonl
+│      14b_coder_seed_io.jsonl
+│      14b_code_f_seed_io.jsonl
+│      14b_seed_io.jsonl
+│      3b_coder_code_f_seed_io.jsonl
+│      3b_coder_seed_io.jsonl
+│      7b_coder_code_f_seed_io.jsonl
+│      7b_coder_seed_io.jsonl
+│      7b_code_f_seed_io.jsonl
+│      7b_seed_io.jsonl
+│      llama_64_code_f_seed_io.jsonl
+│      llama_64_seed_io.jsonl
+│      
+├─evaluation
+│  ├─code_eval
+│  │  ├─coding
+│  │  │  │  __init__.py
+│  │  │  │  
+│  │  │  ├─evalplus
+│  │  │  │  │  .dockerignore
+│  │  │  │  │  .gitignore
+│  │  │  │  │  .pre-commit-config.yaml
+│  │  │  │  │  CITATION.cff
+│  │  │  │  │  Dockerfile
+│  │  │  │  │  LICENSE
+│  │  │  │  │  MANIFEST.in
+│  │  │  │  │  pyproject.toml
+│  │  │  │  │  README.md
+│  │  │  │  │  release.sh
+│  │  │  │  │  requirements-evalperf.txt
+│  │  │  │  │  requirements.txt
+│  │  │  │  │  setup.cfg
+│  │  │  │  │  
+│  │  │  │  ├─.github
+│  │  │  │  │  └─ISSUE_TEMPLATE
+│  │  │  │  │          buggy_contract.yml
+│  │  │  │  │          buggy_test.yml
+│  │  │  │  │          config.yml
+│  │  │  │  │          model_eval_request.yml
+│  │  │  │  │          
+│  │  │  │  ├─docs
+│  │  │  │  │      cli.md
+│  │  │  │  │      evalperf.md
+│  │  │  │  │      execution.md
+│  │  │  │  │      
+│  │  │  │  ├─evalplus
+│  │  │  │  │  │  codegen.py
+│  │  │  │  │  │  config.py
+│  │  │  │  │  │  evalperf.py
+│  │  │  │  │  │  evaluate.py
+│  │  │  │  │  │  inputgen.py
+│  │  │  │  │  │  lecacy_sanitize.py
+│  │  │  │  │  │  sanitize.py
+│  │  │  │  │  │  syncheck.py
+│  │  │  │  │  │  utils.py
+│  │  │  │  │  │  __init__.py
+│  │  │  │  │  │  
+│  │  │  │  │  ├─data
+│  │  │  │  │  │      humaneval.py
+│  │  │  │  │  │      mbpp.py
+│  │  │  │  │  │      utils.py
+│  │  │  │  │  │      __init__.py
+│  │  │  │  │  │      
+│  │  │  │  │  ├─eval
+│  │  │  │  │  │      utils.py
+│  │  │  │  │  │      _special_oracle.py
+│  │  │  │  │  │      __init__.py
+│  │  │  │  │  │      
+│  │  │  │  │  ├─gen
+│  │  │  │  │  │  │  chatgpt_gen.py
+│  │  │  │  │  │  │  mut_gen.py
+│  │  │  │  │  │  │  type_mut.py
+│  │  │  │  │  │  │  __init__.py
+│  │  │  │  │  │  │  
+│  │  │  │  │  │  └─util
+│  │  │  │  │  │          anthropic_request.py
+│  │  │  │  │  │          openai_request.py
+│  │  │  │  │  │          __init__.py
+│  │  │  │  │  │          
+│  │  │  │  │  ├─perf
+│  │  │  │  │  │      profile.py
+│  │  │  │  │  │      sampling.py
+│  │  │  │  │  │      sas.py
+│  │  │  │  │  │      select_pe_inputs.py
+│  │  │  │  │  │      select_pe_tasks.py
+│  │  │  │  │  │      __init__.py
+│  │  │  │  │  │      
+│  │  │  │  │  └─provider
+│  │  │  │  │          anthropic.py
+│  │  │  │  │          base.py
+│  │  │  │  │          bedrock.py
+│  │  │  │  │          google.py
+│  │  │  │  │          gptqmodel.py
+│  │  │  │  │          hf.py
+│  │  │  │  │          openai.py
+│  │  │  │  │          utility.py
+│  │  │  │  │          vllm.py
+│  │  │  │  │          __init__.py
+│  │  │  │  │          
+│  │  │  │  ├─gallary
+│  │  │  │  │      render.gif
+│  │  │  │  │      
+│  │  │  │  ├─tests
+│  │  │  │  │      requirements.txt
+│  │  │  │  │      test_legacy_sanitizer.py
+│  │  │  │  │      test_treesitter_sanitizer.py
+│  │  │  │  │      
+│  │  │  │  └─tools
+│  │  │  │      │  checker.py
+│  │  │  │      │  collect_valid_solutions.py
+│  │  │  │      │  directory_to_jsonl.py
+│  │  │  │      │  filter_inputs.py
+│  │  │  │      │  merge_dataset.py
+│  │  │  │      │  render.py
+│  │  │  │      │  requirements.txt
+│  │  │  │      │  sanitize.py
+│  │  │  │      │  stat_plus.py
+│  │  │  │      │  viz_passrate.py
+│  │  │  │      │  zip_solutions.py
+│  │  │  │      │  
+│  │  │  │      ├─evalperf
+│  │  │  │      │      hf_upload.py
+│  │  │  │      │      intra_model_viz.py
+│  │  │  │      │      pairwise_heatmap.py
+│  │  │  │      │      viz_by_params.py
+│  │  │  │      │      
+│  │  │  │      ├─humaneval
+│  │  │  │      │      check_ground_truth.py
+│  │  │  │      │      filter_extreme.py
+│  │  │  │      │      fix_utils.py
+│  │  │  │      │      fix_v011.py
+│  │  │  │      │      fix_v012.py
+│  │  │  │      │      fix_v013.py
+│  │  │  │      │      fix_v014.py
+│  │  │  │      │      fix_v015.py
+│  │  │  │      │      fix_v016.py
+│  │  │  │      │      fix_v017.py
+│  │  │  │      │      fix_v018.py
+│  │  │  │      │      fix_v019.py
+│  │  │  │      │      init_ground_truth.py
+│  │  │  │      │      init_plus.py
+│  │  │  │      │      to_original_fmt.py
+│  │  │  │      │      
+│  │  │  │      ├─mbpp
+│  │  │  │      │      check_ground_truth.py
+│  │  │  │      │      filter_extreme.py
+│  │  │  │      │      fix_v010.py
+│  │  │  │      │      fix_v020.py
+│  │  │  │      │      init_ground_truth.py
+│  │  │  │      │      init_plus.py
+│  │  │  │      │      to_original_fmt.py
+│  │  │  │      │      
+│  │  │  │      ├─tsr
+│  │  │  │      │      .gitignore
+│  │  │  │      │      coverage_init.py
+│  │  │  │      │      minimization.py
+│  │  │  │      │      mutation_init.py
+│  │  │  │      │      README.md
+│  │  │  │      │      requirements.txt
+│  │  │  │      │      run.py
+│  │  │  │      │      sample_init.py
+│  │  │  │      │      utils.py
+│  │  │  │      │      __init__.py
+│  │  │  │      │      
+│  │  │  │      └─_experimental
+│  │  │  │              evaluate_coverage.py
+│  │  │  │              evaluate_runtime.py
+│  │  │  │              generate_big_input.py
+│  │  │  │              README.md
+│  │  │  │              set_cover.py
+│  │  │  │              topset_distill.py
+│  │  │  │              type_mut_for_eff.py
+│  │  │  │              
+│  │  │  └─LiveCodeBench
+│  │  │      │  .gitignore
+│  │  │      │  ERRATA.md
+│  │  │      │  lcb_sky.yml
+│  │  │      │  LICENSE
+│  │  │      │  poetry.lock
+│  │  │      │  pyproject.toml
+│  │  │      │  README.md
+│  │  │      │  uv.lock
+│  │  │      │  
+│  │  │      ├─assets
+│  │  │      │  └─images
+│  │  │      │          contamination1.png
+│  │  │      │          contamination2.png
+│  │  │      │          lcb.png
+│  │  │      │          lcb_vs_he.png
+│  │  │      │          lc_barchart.png
+│  │  │      │          tasks_radar.png
+│  │  │      │          
+│  │  │      └─lcb_runner
+│  │  │          │  lm_styles.py
+│  │  │          │  
+│  │  │          ├─benchmarks
+│  │  │          │      code_execution.py
+│  │  │          │      code_generation.py
+│  │  │          │      test_output_prediction.py
+│  │  │          │      __init__.py
+│  │  │          │      
+│  │  │          ├─evaluation
+│  │  │          │      compute_code_execution_metrics.py
+│  │  │          │      compute_code_generation_metrics.py
+│  │  │          │      compute_scores.py
+│  │  │          │      compute_test_output_prediction_metrics.py
+│  │  │          │      old_results_check.py
+│  │  │          │      pass_k_utils.py
+│  │  │          │      testing_util.py
+│  │  │          │      utils_execute.py
+│  │  │          │      __init__.py
+│  │  │          │      
+│  │  │          ├─prompts
+│  │  │          │  │  code_execution.py
+│  │  │          │  │  code_generation.py
+│  │  │          │  │  self_repair.py
+│  │  │          │  │  test_output_prediction.py
+│  │  │          │  │  __init__.py
+│  │  │          │  │  
+│  │  │          │  └─few_shot_examples
+│  │  │          │      └─generation
+│  │  │          │              func.json
+│  │  │          │              stdin.json
+│  │  │          │              
+│  │  │          ├─runner
+│  │  │          │      base_runner.py
+│  │  │          │      claude3_runner.py
+│  │  │          │      claude_runner.py
+│  │  │          │      cohere_runner.py
+│  │  │          │      custom_evaluator.py
+│  │  │          │      deepseek_runner.py
+│  │  │          │      fireworks_runner.py
+│  │  │          │      gemini_runner.py
+│  │  │          │      main.py
+│  │  │          │      mistral_runner.py
+│  │  │          │      oai_runner.py
+│  │  │          │      parser.py
+│  │  │          │      runner_utils.py
+│  │  │          │      scenario_router.py
+│  │  │          │      vllm_runner.py
+│  │  │          │      
+│  │  │          └─utils
+│  │  │                  extraction_utils.py
+│  │  │                  multiprocess.py
+│  │  │                  path_utils.py
+│  │  │                  scenarios.py
+│  │  │                  
+│  │  ├─data
+│  │  │      HumanEvalPlus.jsonl
+│  │  │      MbppPlus.jsonl
+│  │  │      
+│  │  └─scripts
+│  │          run_evalplus.sh
+│  │          run_lcb_gen.sh
+│  │          
+│  └─math_eval
+│      │  collect_all_math_results.py
+│      │  eval_math_nodes.sh
+│      │  freeze_requirements.txt
+│      │  README.md
+│      │  requirements.txt
+│      │  run.sh
+│      │  
+│      └─eval
+│          │  custom_evaluate.py
+│          │  data_loader.py
+│          │  evaluate.py
+│          │  examples.py
+│          │  grader.py
+│          │  latex2sympy.tar.gz
+│          │  math_eval.py
+│          │  math_utils.py
+│          │  model_utils.py
+│          │  original_LICENSE
+│          │  parser.py
+│          │  python_executor.py
+│          │  trajectory.py
+│          │  utils.py
+│          │  
+│          ├─data
+│          │  ├─aime24
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─aime25
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─amc23
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─aqua
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─asdiv
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─carp_en
+│          │  │      demo.json
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─cmath
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─cn_middle_school
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─college_math
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─eval_rm_maj_example
+│          │  │      math_cot_100.jsonl
+│          │  │      
+│          │  ├─gaokao2023en
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gaokao2024_I
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gaokao2024_II
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gaokao2024_mix
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gaokao_math_cloze
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gaokao_math_qa
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gpqa
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─gsm8k
+│          │  │      test.jsonl
+│          │  │      train.jsonl
+│          │  │      
+│          │  ├─hmmt_2024
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─hmmt_2025
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─livemathbench
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─math
+│          │  │      test.jsonl
+│          │  │      train.jsonl
+│          │  │      
+│          │  ├─math500
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─mawps
+│          │  │      addsub.jsonl
+│          │  │      multiarith.jsonl
+│          │  │      singleeq.jsonl
+│          │  │      singleop.jsonl
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─minerva_math
+│          │  │      README.md
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─mmlu_stem
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─olympiadbench
+│          │  │      test.json
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─sat_math
+│          │  │      test.jsonl
+│          │  │      
+│          │  ├─svamp
+│          │  │      test.jsonl
+│          │  │      
+│          │  └─tabmwp
+│          │          test.jsonl
+│          │          
+│          └─sh
+│                  collect_results.py
+│                  convert_and_evaluate_gpu_nodes.sh
+│                  eval.sh
+│                  
+├─extras
+│      azr_base_14b.log
+│      azr_coder_14b.log
+│      llama.log
+│      
+├─scripts
+│  ├─seeding
+│  │      14b.sh
+│  │      7b.sh
+│  │      coder14b.sh
+│  │      coder3b.sh
+│  │      coder7b.sh
+│  │      llama.sh
+│  │      
+│  └─selfplay
+│          14b.sh
+│          7b.sh
+│          coder14b.sh
+│          coder3b.sh
+│          coder7b.sh
+│          llama.sh
+│          
+└─verl
+    │  .gitignore
+    │  .readthedocs.yaml
+    │  .style.yapf
+    │  LICENSE
+    │  Notice.txt
+    │  pyproject.toml
+    │  README.md
+    │  requirements.txt
+    │  setup.py
+    │  
+    ├─.github
+    │  │  dependabot.yml
+    │  │  
+    │  └─workflows
+    │          dataset.yml
+    │          e2e_digit_completion.yml
+    │          e2e_gsm8k.yml
+    │          e2e_gsm8k_megatron.yml
+    │          e2e_lora.yml
+    │          e2e_sft.yml
+    │          model.yml
+    │          ray_test.yml
+    │          sandbox.yml
+    │          sanity.yml
+    │          scorecard.yml
+    │          vllm.yml
+    │          yapf_format.yml
+    │          
+    ├─docker
+    │      Dockerfile.ngc.vllm
+    │      Dockerfile.vemlp.vllm.te
+    │      
+    ├─docs
+    │  │  conf.py
+    │  │  hybrid_flow.rst
+    │  │  index.rst
+    │  │  Makefile
+    │  │  README.md
+    │  │  README_vllm0.7.md
+    │  │  requirements-docs.txt
+    │  │  
+    │  ├─advance
+    │  │      dpo_extension.rst
+    │  │      fsdp_extension.rst
+    │  │      megatron_extension.rst
+    │  │      placement.rst
+    │  │      
+    │  ├─examples
+    │  │      config.rst
+    │  │      gsm8k_example.rst
+    │  │      ppo_code_architecture.rst
+    │  │      
+    │  ├─experiment
+    │  │      ppo.rst
+    │  │      
+    │  ├─faq
+    │  │      faq.rst
+    │  │      
+    │  ├─perf
+    │  │      perf_tuning.rst
+    │  │      
+    │  ├─preparation
+    │  │      prepare_data.rst
+    │  │      reward_function.rst
+    │  │      
+    │  ├─start
+    │  │      install.rst
+    │  │      quickstart.rst
+    │  │      
+    │  ├─workers
+    │  │      fsdp_workers.rst
+    │  │      megatron_workers.rst
+    │  │      ray_trainer.rst
+    │  │      
+    │  └─_static
+    │          logo.png
+    │          
+    ├─examples
+    │  ├─data_preprocess
+    │  │      full_hh_rlhf.py
+    │  │      gsm8k.py
+    │  │      hellaswag.py
+    │  │      math_dataset.py
+    │  │      
+    │  ├─generation
+    │  │      run_deepseek_v2_lite_math.sh
+    │  │      
+    │  ├─grpo_trainer
+    │  │      run_deepseek7b_llm.sh
+    │  │      run_deepseek7b_llm_seq_balance.sh
+    │  │      run_qwen2-7b.sh
+    │  │      run_qwen2-7b_seq_balance.sh
+    │  │      
+    │  ├─ppo_trainer
+    │  │      run_deepseek7b_llm.sh
+    │  │      run_deepseek7b_llm_sp2.sh
+    │  │      run_deepseek_full_hh_rlhf.sh
+    │  │      run_deepseek_math_gsm8k_megatron.sh
+    │  │      run_deepseek_megatron.sh
+    │  │      run_gemma.sh
+    │  │      run_qwen2-7b.sh
+    │  │      run_qwen2-7b_math_gsm8k_megatron.sh
+    │  │      run_qwen2-7b_rm.sh
+    │  │      run_qwen2-7b_rm_seq_balance.sh
+    │  │      run_qwen2-7b_seq_balance.sh
+    │  │      run_qwen2.5-32b.sh
+    │  │      
+    │  ├─remax_trainer
+    │  │      run_qwen2.5-3b_seq_balance.sh
+    │  │      run_qwen2.5-7b_seq_balance.sh
+    │  │      
+    │  ├─rloo_trainer
+    │  │      run_qwen2-7b.sh
+    │  │      
+    │  ├─sft
+    │  │  └─gsm8k
+    │  │          run_deepseek_6b7.sh
+    │  │          run_gemma_2b.sh
+    │  │          run_gemma_7b.sh
+    │  │          run_qwen_05_peft.sh
+    │  │          run_qwen_05_sp2.sh
+    │  │          run_qwen_05_sp2_liger.sh
+    │  │          
+    │  ├─slurm
+    │  │      ray_on_slurm.slurm
+    │  │      
+    │  └─split_placement
+    │      │  main_ppo_split.py
+    │      │  README.md
+    │      │  run_deepseek7b_llm.sh
+    │      │  split_monkey_patch.py
+    │      │  
+    │      └─config
+    │              ppo_trainer_split.yaml
+    │              
+    ├─patches
+    │      megatron_v4.patch
+    │      
+    ├─scripts
+    │      format.sh
+    │      model_merger.py
+    │      
+    ├─tests
+    │  │  kill_github_tests.sh
+    │  │  __init__.py
+    │  │  
+    │  ├─checkpoint
+    │  │      test_fsdp_ckpt.py
+    │  │      
+    │  ├─distro
+    │  │      requirements.py
+    │  │      
+    │  ├─e2e
+    │  │  │  check_results.py
+    │  │  │  run_deepseek_megatron.sh
+    │  │  │  run_qwen_gsm8k_function_rm.sh
+    │  │  │  run_qwen_gsm8k_function_rm_grpo.sh
+    │  │  │  run_qwen_gsm8k_function_rm_no_rmpad.sh
+    │  │  │  run_qwen_gsm8k_function_rm_remax.sh
+    │  │  │  run_qwen_gsm8k_model_rm.sh
+    │  │  │  run_qwen_gsm8k_model_rm_liger_kernel.sh
+    │  │  │  run_qwen_gsm8k_model_rm_no_rmpad.sh
+    │  │  │  run_qwen_gsm8k_model_rm_seq_balance.sh
+    │  │  │  run_qwen_gsm8k_model_rm_ulysses.sh
+    │  │  │  run_qwen_megatron.sh
+    │  │  │  run_ray_trainer.sh
+    │  │  │  run_ray_trainer_rmpad.sh
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  ├─arithmetic_sequence
+    │  │  │  ├─data
+    │  │  │  │      create_dataset.py
+    │  │  │  │      test.parquet
+    │  │  │  │      train.parquet
+    │  │  │  │      
+    │  │  │  ├─model
+    │  │  │  │      config.json
+    │  │  │  │      create_model_tokenizer.py
+    │  │  │  │      generation_config.json
+    │  │  │  │      model.safetensors
+    │  │  │  │      tokenizer_config.json
+    │  │  │  │      
+    │  │  │  └─rl
+    │  │  │          main_trainer.py
+    │  │  │          README.md
+    │  │  │          
+    │  │  └─envs
+    │  │      │  __init__.py
+    │  │      │  
+    │  │      └─digit_completion
+    │  │              task.py
+    │  │              tokenizer.py
+    │  │              __init__.py
+    │  │              
+    │  ├─gpu_utility
+    │  │      test_memory_buffers.py
+    │  │      test_ops.py
+    │  │      test_torch_functional.py
+    │  │      
+    │  ├─model
+    │  │      test_transformer.py
+    │  │      test_transformers_ulysses.py
+    │  │      
+    │  ├─ray
+    │  │  │  test_check_worker_alive.py
+    │  │  │  test_colocated_workers.py
+    │  │  │  test_data_transfer.py
+    │  │  │  test_driverfunc_to_worker.py
+    │  │  │  test_high_level_scheduling_api.py
+    │  │  │  test_ray_local_envs.py
+    │  │  │  test_rvdz.py
+    │  │  │  test_worker_group_basics.py
+    │  │  │  test_worker_group_torch.py
+    │  │  │  
+    │  │  ├─check_worker_alive
+    │  │  │      main.py
+    │  │  │      
+    │  │  └─detached_worker
+    │  │          client.py
+    │  │          README.md
+    │  │          run.sh
+    │  │          server.py
+    │  │          
+    │  ├─rollout
+    │  │      run_fsdp_vllm.py
+    │  │      test_vllm_hf_loader.py
+    │  │      test_vllm_spmd.py
+    │  │      
+    │  ├─sandbox
+    │  │      test_sandbox.py
+    │  │      
+    │  ├─sanity
+    │  │      check_license.py
+    │  │      test_import.py
+    │  │      
+    │  ├─sft
+    │  │      run_sft.sh
+    │  │      run_sft_qwen05_peft.sh
+    │  │      run_sft_qwen05_sp2_liger.sh
+    │  │      run_sft_sp_loss_match.sh
+    │  │      test_sp_loss_match.py
+    │  │      
+    │  ├─utility
+    │  │      test_tensor_dict_utilities.py
+    │  │      
+    │  └─verl
+    │      └─utils
+    │          └─dataset
+    │                  test_rl_dataset.py
+    │                  test_rm_dataset.py
+    │                  test_sft_dataset.py
+    │                  
+    └─verl
+        │  protocol.py
+        │  __init__.py
+        │  
+        ├─models
+        │  │  README.md
+        │  │  registry.py
+        │  │  weight_loader_registry.py
+        │  │  __init__.py
+        │  │  
+        │  ├─llama
+        │  │  │  __init__.py
+        │  │  │  
+        │  │  └─megatron
+        │  │      │  modeling_llama_megatron.py
+        │  │      │  __init__.py
+        │  │      │  
+        │  │      ├─checkpoint_utils
+        │  │      │      llama_loader.py
+        │  │      │      llama_saver.py
+        │  │      │      __init__.py
+        │  │      │      
+        │  │      └─layers
+        │  │              parallel_attention.py
+        │  │              parallel_decoder.py
+        │  │              parallel_linear.py
+        │  │              parallel_mlp.py
+        │  │              parallel_rmsnorm.py
+        │  │              __init__.py
+        │  │              
+        │  ├─qwen2
+        │  │  │  __init__.py
+        │  │  │  
+        │  │  └─megatron
+        │  │      │  modeling_qwen2_megatron.py
+        │  │      │  __init__.py
+        │  │      │  
+        │  │      ├─checkpoint_utils
+        │  │      │      qwen2_loader.py
+        │  │      │      qwen2_saver.py
+        │  │      │      __init__.py
+        │  │      │      
+        │  │      └─layers
+        │  │              parallel_attention.py
+        │  │              parallel_decoder.py
+        │  │              parallel_linear.py
+        │  │              parallel_mlp.py
+        │  │              parallel_rmsnorm.py
+        │  │              __init__.py
+        │  │              
+        │  └─transformers
+        │          llama.py
+        │          monkey_patch.py
+        │          qwen2.py
+        │          __init__.py
+        │          
+        ├─single_controller
+        │  │  __init__.py
+        │  │  
+        │  ├─base
+        │  │  │  decorator.py
+        │  │  │  worker.py
+        │  │  │  worker_group.py
+        │  │  │  __init__.py
+        │  │  │  
+        │  │  ├─megatron
+        │  │  │      worker.py
+        │  │  │      worker_group.py
+        │  │  │      __init__.py
+        │  │  │      
+        │  │  └─register_center
+        │  │          ray.py
+        │  │          __init__.py
+        │  │          
+        │  └─ray
+        │          base.py
+        │          megatron.py
+        │          __init__.py
+        │          
+        ├─third_party
+        │  │  __init__.py
+        │  │  
+        │  └─vllm
+        │      │  __init__.py
+        │      │  
+        │      ├─vllm_spmd
+        │      │      dtensor_weight_loaders.py
+        │      │      __init__.py
+        │      │      
+        │      ├─vllm_v_0_3_1
+        │      │      arg_utils.py
+        │      │      config.py
+        │      │      llm.py
+        │      │      llm_engine_sp.py
+        │      │      model_loader.py
+        │      │      model_runner.py
+        │      │      parallel_state.py
+        │      │      tokenizer.py
+        │      │      weight_loaders.py
+        │      │      worker.py
+        │      │      __init__.py
+        │      │      
+        │      ├─vllm_v_0_4_2
+        │      │      arg_utils.py
+        │      │      config.py
+        │      │      dtensor_weight_loaders.py
+        │      │      hf_weight_loader.py
+        │      │      llm.py
+        │      │      llm_engine_sp.py
+        │      │      megatron_weight_loaders.py
+        │      │      model_loader.py
+        │      │      model_runner.py
+        │      │      parallel_state.py
+        │      │      spmd_gpu_executor.py
+        │      │      tokenizer.py
+        │      │      worker.py
+        │      │      __init__.py
+        │      │      
+        │      ├─vllm_v_0_5_4
+        │      │      arg_utils.py
+        │      │      config.py
+        │      │      dtensor_weight_loaders.py
+        │      │      hf_weight_loader.py
+        │      │      llm.py
+        │      │      llm_engine_sp.py
+        │      │      megatron_weight_loaders.py
+        │      │      model_loader.py
+        │      │      model_runner.py
+        │      │      parallel_state.py
+        │      │      spmd_gpu_executor.py
+        │      │      tokenizer.py
+        │      │      worker.py
+        │      │      __init__.py
+        │      │      
+        │      └─vllm_v_0_6_3
+        │              arg_utils.py
+        │              config.py
+        │              dtensor_weight_loaders.py
+        │              hf_weight_loader.py
+        │              llm.py
+        │              llm_engine_sp.py
+        │              megatron_weight_loaders.py
+        │              model_loader.py
+        │              model_runner.py
+        │              parallel_state.py
+        │              spmd_gpu_executor.py
+        │              tokenizer.py
+        │              worker.py
+        │              __init__.py
+        │              
+        ├─trainer
+        │  │  fsdp_sft_trainer.py
+        │  │  main_eval.py
+        │  │  main_generation.py
+        │  │  main_ppo.py
+        │  │  runtime_env.yaml
+        │  │  __init__.py
+        │  │  
+        │  ├─config
+        │  │      evaluation.yaml
+        │  │      generation.yaml
+        │  │      ppo_megatron_trainer.yaml
+        │  │      ppo_trainer.yaml
+        │  │      sft_trainer.yaml
+        │  │      
+        │  └─ppo
+        │          core_algos.py
+        │          ray_trainer.py
+        │          __init__.py
+        │          
+        ├─utils
+        │  │  config.py
+        │  │  distributed.py
+        │  │  flops_counter.py
+        │  │  fs.py
+        │  │  fsdp_utils.py
+        │  │  hdfs_io.py
+        │  │  import_utils.py
+        │  │  logging_utils.py
+        │  │  megatron_utils.py
+        │  │  memory_buffer.py
+        │  │  model.py
+        │  │  py_functional.py
+        │  │  ray_utils.py
+        │  │  seqlen_balancing.py
+        │  │  tokenizer.py
+        │  │  torch_dtypes.py
+        │  │  torch_functional.py
+        │  │  tracking.py
+        │  │  ulysses.py
+        │  │  __init__.py
+        │  │  
+        │  ├─checkpoint
+        │  │      checkpoint_manager.py
+        │  │      fsdp_checkpoint_manager.py
+        │  │      __init__.py
+        │  │      
+        │  ├─dataset
+        │  │      README.md
+        │  │      rl_dataset.py
+        │  │      rm_dataset.py
+        │  │      sft_dataset.py
+        │  │      __init__.py
+        │  │      
+        │  ├─debug
+        │  │      performance.py
+        │  │      trajectory_tracker.py
+        │  │      __init__.py
+        │  │      
+        │  ├─logger
+        │  │      aggregate_logger.py
+        │  │      __init__.py
+        │  │      
+        │  ├─megatron
+        │  │      memory.py
+        │  │      optimizer.py
+        │  │      optimizer_config.py
+        │  │      pipeline_parallel.py
+        │  │      sequence_parallel.py
+        │  │      tensor_parallel.py
+        │  │      __init__.py
+        │  │      
+        │  ├─rendezvous
+        │  │      ray_backend.py
+        │  │      __init__.py
+        │  │      
+        │  └─reward_score
+        │      │  gsm8k.py
+        │      │  math.py
+        │      │  __init__.py
+        │      │  
+        │      ├─prime_code
+        │      │      testing_util.py
+        │      │      utils.py
+        │      │      __init__.py
+        │      │      
+        │      └─prime_math
+        │              grader.py
+        │              math_normalize.py
+        │              __init__.py
+        │              
+        ├─version
+        │      version
+        │      
+        └─workers
+            │  fsdp_workers.py
+            │  megatron_workers.py
+            │  __init__.py
+            │  
+            ├─actor
+            │      base.py
+            │      dp_actor.py
+            │      megatron_actor.py
+            │      __init__.py
+            │      
+            ├─critic
+            │      base.py
+            │      dp_critic.py
+            │      megatron_critic.py
+            │      __init__.py
+            │      
+            ├─reward_manager
+            │      naive.py
+            │      prime.py
+            │      __init__.py
+            │      
+            ├─reward_model
+            │  │  base.py
+            │  │  __init__.py
+            │  │  
+            │  └─megatron
+            │          reward_model.py
+            │          __init__.py
+            │          
+            ├─rollout
+            │  │  base.py
+            │  │  hf_rollout.py
+            │  │  tokenizer.py
+            │  │  __init__.py
+            │  │  
+            │  ├─naive
+            │  │      naive_rollout.py
+            │  │      __init__.py
+            │  │      
+            │  └─vllm_rollout
+            │          vllm_rollout.py
+            │          vllm_rollout_spmd.py
+            │          __init__.py
+            │          
+            └─sharding_manager
+                    base.py
+                    fsdp_ulysses.py
+                    fsdp_vllm.py
+                    megatron_vllm.py
+                    __init__.py
+                    

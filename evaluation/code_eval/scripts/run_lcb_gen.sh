@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Default values
-MODEL_PATH="andrewzh/Absolute_Zero_Reasoner-Coder-7b"
+MODEL_PATH="/root/autodl-tmp/models/Qwen2.5-3B-Base/qwen2.5-3b"
 CUDA_GPU_ID="0"
 NUM_GPUS=1
 BATCH_SIZE=128
