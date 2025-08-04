@@ -487,3 +487,5 @@ Feel free to contact Andrew Zhao via email: zqc21@mails.tsinghua.edu.cn
 </div>
 
 [![Star History Chart](https://api.star-history.com/svg?repos=LeapLabTHU/Absolute-Zero-Reasoner&type=Date)](https://www.star-history.com/#LeapLabTHU/Absolute-Zero-Reasoner&Date)
+# personal_azr
+Learning and practicing academic research — one experiment at a time.
